@@ -1,0 +1,22 @@
+{
+  "wheel_id": 995,
+  "structure": "umbrella",
+  "slug": "newcastlehomeloanbroker-109",
+  "project": "home-loan-brokers-newcastle-glossary-937ee30df5d8e340a8d3c1057f",
+  "parent_t1_ref": "newcastlehomeloanbroker-154",
+  "node_role": "feeder",
+  "money_target": "newcastlehomeloanbroker.com.au",
+  "primary_kw": "home loan brokers newcastle glossary",
+  "intended_url": "https://sitesau.github.io/newcastlehomeloanbroker-109/",
+  "tier": "T2",
+  "writeback_nonce": "4762a983b03919ee",
+  "links": [
+    {
+      "target_url": "https://sites-e470-2.web.app/home-loan-brokers-newcastle-planning-guide-04e6f21718051981c11b/",
+      "anchor": "the related resource",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "generic"
+    }
+  ]
+}
